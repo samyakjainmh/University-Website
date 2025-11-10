@@ -1,0 +1,233 @@
+*{
+  margin:0;
+  padding:0;
+   font-family: "Lora", serif;
+     scroll-behavior: smooth;
+}
+.header {
+  min-height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("eduford_img/banner.png"); /* your background image */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* ✅ keeps background fixed */
+  position: relative;
+  color: white;
+}
+
+nav{
+  display: flex;
+  padding: 2% 6%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav img{
+  width: 150px;
+}
+.nav-links{
+  flex: 1;
+  text-align: right;
+}
+.nav-links ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+  position: relative;
+}
+.nav-links ul li a{
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+.nav-links ul li::after{
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #f44336;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+.nav-links ul li:hover::after{
+  width: 100%;
+}
+.text-box{
+  width: 90%;
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+}
+.text-box h1{
+  font-size: 62px;
+}
+.text-box p{
+  margin: 10px 0 40px;
+  font-size: 14px;
+  color: white;
+}
+.hero-btn{
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 12px 34px;
+  font-size: 13px;
+  background: transparent;
+  position: relative;
+  cursor: pointer;
+}
+.hero-btn:hover{
+  border: 1px solid #f44336;
+  background:#f44336;
+  transition: 1s;
+}
+nav .fa{
+  display: none;
+}
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lora", serif;
+} */
+
+#contact {
+  width: 80%;
+  margin: auto;
+  padding: 80px 0;
+  text-align: center;
+  
+}
+
+#contact h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+#contact p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* ---------- Flexbox Row ---------- */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: nowrap;
+  margin-bottom: 50px;
+}
+
+/* ---------- Contact Columns ---------- */
+.contact-col {
+  flex-basis: 48%;
+  text-align: left;
+}
+
+/* ---------- Contact Info ---------- */
+.contact-col h2 {
+  color: #a11e1e;
+  margin-bottom: 15px;
+}
+
+.contact-col p {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* ---------- Contact Form ---------- */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #a11e1e;
+}
+
+.btn {
+  background: #a11e1e;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #8e1a1a;
+}
+
+
+@media (max-width:700px){
+  .text-box h1{
+    font-size: 20px;
+  }
+  .nav-links ul li{
+    display: block;
+  }
+  .nav-links{
+    position: absolute;
+    background: #f44336;
+    height: 100vh;
+    width: 200px;
+    top: 0;
+    right: -200px;
+    text-align: left;
+    z-index: 2;
+    transition: 1s;
+  }
+  nav .fa{
+    display: block;
+    color: white;
+    margin: 10px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  .nav-links ul{
+    padding: 30px;
+  }
+   .contact {
+    width: 90%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .contact-col {
+    flex-basis: 100%;
+  }
+
+  .contact h1 {
+    font-size: 28px;
+  }
+
+  .contact p {
+    font-size: 15px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
