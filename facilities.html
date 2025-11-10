@@ -1,15 +1,34 @@
 <html>
-  <head>
-    <meta name="viewport" content="with=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="facilities.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<head>
+  <meta name="viewport" content="with=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="facilities.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Ga+Maamli&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans+KR:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Parkinsans:wght@300..800&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Protest+Revolution&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
-    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
-  </head>
-  <body>
+  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <section class="background">
+    <nav>
+      <a href="index.html"><img src="eduford_img/logo.png"></a>
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./course.html">Course</a></li>
+          <li><a href="./campus.html">Campus</a></li>
+          <li><a href="./facilities.html">Facilities</a></li>
+          <li><a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
     <section class="facilities">
       <h1>Our Facilities</h1>
       <p>Lorem opsum dolor sit amet,conscctetur adipsing elit.</p>
@@ -19,17 +38,29 @@
           <h3>World Class Library</h3>
           <p>Lorem opsum dolor sit amet,conscctetur adipsing elit.</p>
         </div>
-         <div class="facilities-col">
+        <div class="facilities-col">
           <img src="./eduford_img/basketball.png" alt="">
           <h3>Largest Play Ground</h3>
           <p>Lorem opsum dolor sit amet,conscctetur adipsing elit.</p>
         </div>
-         <div class="facilities-col">
+        <div class="facilities-col">
           <img src="./eduford_img/cafeteria.png" alt="">
           <h3>Testy And Healthy Food</h3>
           <p>Lorem opsum dolor sit amet,conscctetur adipsing elit.</p>
         </div>
       </div>
     </section>
-  </body>
+  </section>
+  <script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+      navLinks.style.right = "0";
+    }
+    function hideMenu() {
+      navLinks.style.right = "-200px";
+    }
+  </script>
+</body>
+
 </html>
